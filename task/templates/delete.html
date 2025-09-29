@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+
+<form action=""method="post">
+    {% csrf_token %}
+    <p>are you sure you want to delete{{task.title}}</p>
+    <a href="{% url "view" %}">cancel</a>
+
+
+    <input type="submit" name="" id="" value="submit">
+
+
+
+
+
+
+</form>
+
+{% endblock content %}

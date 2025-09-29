@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<form action="" method="post">
+     {% csrf_token %}
+    <h5>title of your task</h5>
+    <input type="text" name="title"  value="{{task.title}}"id="">
+    <h5>description</h5>
+    <textarea name="description" id="">{{task.description}}</textarea>
+    <h5>date created</h5>
+
+    <h5>complete</h5>
+    <input type="checkbox" name="checkbox" id="">
+   
+    <button type="submit">Submit</button>
+
+    {% comment %} <a href="{% url "view" %}">submit</a> {% endcomment %}
+</form>
+{% endblock content %}
